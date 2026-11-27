@@ -53,6 +53,7 @@ return [
     */
 
     'url' => env('APP_URL', 'http://localhost'),
+    'user_files_url' => env('USER_FILES_URL', 'public'),
 
     /*
     |--------------------------------------------------------------------------
