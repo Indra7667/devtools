@@ -1,6 +1,7 @@
 <script setup lang="ts">
-import { usePage } from '@inertiajs/vue3';
+import { usePage, Link } from '@inertiajs/vue3';
 import { computed } from 'vue';
+import { edit } from '@/routes/profile';
 
 import {
   BadgeCheck,
@@ -9,6 +10,7 @@ import {
   CreditCard,
   LogOut,
   Sparkles,
+  Settings
 } from "@lucide/vue"
 
 import {
@@ -89,9 +91,11 @@ const { isMobile } = useSidebar()
           </DropdownMenuLabel>
           <DropdownMenuSeparator />
           <DropdownMenuGroup>
-            <DropdownMenuItem>
-              <Sparkles />
-              Upgrade to Pro
+            <DropdownMenuItem :as-child="true">
+                <Link class="block w-full cursor-pointer" :href="edit()" prefetch>
+                      <Settings />
+                      Config
+                </Link>
             </DropdownMenuItem>
           </DropdownMenuGroup>
           <DropdownMenuSeparator />
