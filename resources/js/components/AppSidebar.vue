@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import type { SidebarProps } from '@/components/ui/sidebar'
+import { list } from '@/routes/companies'
 
 import {
   AudioWaveform,
@@ -56,14 +57,14 @@ const data = {
   ],
   navMain: [
     {
-      title: "Playground",
+      title: "Companies",
       url: "#",
       icon: SquareTerminal,
       isActive: true,
       items: [
         {
-          title: "History",
-          url: "#",
+          title: "List",
+          url: list.url(),
         },
         {
           title: "Starred",
